@@ -389,8 +389,13 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-11-19",
+  "fetched": "2026-11-30",
   "disclosures": [
+    {
+      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+      "date": "20261130",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000227"
+    },
     {
       "title": "주식등의대량보유상황보고서(일반)",
       "date": "20261119",
@@ -405,11 +410,6 @@
       "title": "주식등의대량보유상황보고서(약식)",
       "date": "20260909",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260909000065"
-    },
-    {
-      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "date": "20260831",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260831000155"
     }
   ]
 }

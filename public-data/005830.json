@@ -38,8 +38,13 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-11-27",
+  "fetched": "2026-11-30",
   "disclosures": [
+    {
+      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+      "date": "20261130",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001596"
+    },
     {
       "title": "특수관계인과의수익증권거래",
       "date": "20261124",
@@ -139,11 +144,6 @@
       "title": "특수관계인에대한자금대여",
       "date": "20260901",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260901000217"
-    },
-    {
-      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "date": "20260831",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260831001296"
     }
   ]
 }

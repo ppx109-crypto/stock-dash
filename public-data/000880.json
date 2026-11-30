@@ -321,8 +321,18 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "disclosures": [
+    {
+      "title": "[기재정정]분기보고서 (2026.09)",
+      "date": "20261130",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001517"
+    },
+    {
+      "title": "대규모기업집단현황공시[분기별공시(대표회사용)]",
+      "date": "20261130",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000103"
+    },
     {
       "title": "회사합병결정(종속회사의주요경영사항)              ",
       "date": "20261123",
@@ -407,16 +417,6 @@
       "title": "[기재정정]중대재해발생              ",
       "date": "20260902",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260902800377"
-    },
-    {
-      "title": "[기재정정]반기보고서 (2026.06)",
-      "date": "20260831",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260831001249"
-    },
-    {
-      "title": "대규모기업집단현황공시[분기별공시(대표회사용)]",
-      "date": "20260831",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260831000453"
     }
   ]
 }
