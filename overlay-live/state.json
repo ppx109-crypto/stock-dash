@@ -2,10 +2,10 @@
  "held": {},
  "B": 0.0,
  "applied": "하락",
- "rebalanced_month": "202611",
- "last_day": "20261130",
- "signal_day": "20261111",
- "nav_day": "20261130",
- "nav": 51591110.0,
- "month_start_nav": 50000000.0
+ "rebalanced_month": "202612",
+ "last_day": "20261201",
+ "signal_day": "20261130",
+ "nav_day": "20261201",
+ "nav": 51777440.0,
+ "month_start_nav": 51591110.0
 }
