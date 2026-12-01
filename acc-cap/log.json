@@ -355,5 +355,31 @@
   "held_share_close": 0.3832,
   "trim_f_close": 0.0,
   "trim_f_gap": 0.0
+ },
+ {
+  "date": "20261201",
+  "at": "2026-12-01 15:20",
+  "E": 0.2223,
+  "sigma": 0.049087,
+  "why": "20261102 ~ 20261130 · 든 종목 2",
+  "held_share": 0.3851,
+  "trim_f": 0.4227,
+  "trimmed_share": 0.1627,
+  "orders": [
+   {
+    "book": "idle",
+    "code": "138230",
+    "status": "접수"
+   },
+   {
+    "book": "idle",
+    "code": "251340",
+    "status": "접수"
+   }
+  ],
+  "close_check": "확인",
+  "held_share_close": 0.3853,
+  "trim_f_close": 0.4231,
+  "trim_f_gap": -0.0004
  }
 ]
