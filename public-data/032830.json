@@ -38,8 +38,18 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-11-30",
+  "fetched": "2026-12-02",
   "disclosures": [
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "date": "20261201",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000146"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "date": "20261201",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000140"
+    },
     {
       "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
       "date": "20261130",
