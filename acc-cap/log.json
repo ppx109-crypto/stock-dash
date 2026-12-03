@@ -398,5 +398,20 @@
     "status": "접수"
    }
   ]
+ },
+ {
+  "date": "20261203",
+  "at": "2026-12-03 15:20",
+  "E": 0.228,
+  "sigma": 0.047865,
+  "why": "20261103 ~ 20261201 · 든 종목 2",
+  "held_share": 0.2168,
+  "trim_f": 0.0,
+  "trimmed_share": 0.0,
+  "orders": [],
+  "close_check": "확인",
+  "held_share_close": 0.2162,
+  "trim_f_close": 0.0,
+  "trim_f_gap": 0.0
  }
 ]
