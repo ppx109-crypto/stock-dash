@@ -321,8 +321,18 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-02",
+  "fetched": "2026-12-03",
   "disclosures": [
+    {
+      "title": "자기주식취득결과보고서",
+      "date": "20261203",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000058"
+    },
+    {
+      "title": "주식등의대량보유상황보고서(일반)",
+      "date": "20261202",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000341"
+    },
     {
       "title": "[기재정정]분기보고서 (2026.09)",
       "date": "20261130",

@@ -389,8 +389,18 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-11-27",
+  "fetched": "2026-12-03",
   "disclosures": [
+    {
+      "title": "[발행조건확정]증권신고서(채무증권)",
+      "date": "20261203",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000381"
+    },
+    {
+      "title": "[기재정정]증권신고서(채무증권)",
+      "date": "20261203",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000378"
+    },
     {
       "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
       "date": "20261127",
