@@ -38,8 +38,13 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-11-23",
+  "fetched": "2026-12-04",
   "disclosures": [
+    {
+      "title": "주요사항보고서(상각형조건부자본증권발행결정)",
+      "date": "20261204",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000652"
+    },
     {
       "title": "[기재정정]상각형조건부자본증권발행결정(자회사의 주요경영사항)              ",
       "date": "20261123",
@@ -184,11 +189,6 @@
       "title": "최대주주등소유주식변동신고서              ",
       "date": "20261021",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261021800314"
-    },
-    {
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261019",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261019000211"
     }
   ]
 }
