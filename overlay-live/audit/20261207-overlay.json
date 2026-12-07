@@ -1,0 +1,85 @@
+{
+ "날": "20261207",
+ "봇": "overlay",
+ "기록 시각(한국)": "2026-12-07 15:13:32",
+ "작업 번호": "47757986482",
+ "작업 시도": "1",
+ "부른 까닭": "workflow_dispatch",
+ "작업 코드 커밋": "3c1f7cc835ff493c41489a52e5f13d543037d0cc",
+ "판단 때 저장소 HEAD": "3f09652032f08fa8a482e015b8b56812189e86b1",
+ "코드": {
+  "overlay_live.py": "2d8fca8cac9fb47b98f24a791adc58fc7ec6b4c8"
+ },
+ "입력": {
+  "st": {
+   "held": {
+    "122630": 172
+   },
+   "B": 10194413.774999999,
+   "applied": "상승",
+   "rebalanced_month": "202612",
+   "last_day": "20261204",
+   "signal_day": "20261203",
+   "nav_day": "20261207",
+   "nav": 51699520.0,
+   "month_start_nav": 51591110.0
+  },
+  "day": "20261207",
+  "prev_day": "20261204",
+  "stale": false,
+  "state": "상승",
+  "nav": 51699520.0,
+  "rows_len": 5959,
+  "rows_last": [
+   [
+    "20261202",
+    84135.0
+   ],
+   [
+    "20261203",
+    86900.0
+   ],
+   [
+    "20261204",
+    82330.0
+   ]
+  ]
+ },
+ "결과": {
+  "rebalance": false
+ },
+ "입력 지문": "8f7c6282bafc1b4823830fdd5c4da80cc748ecdac566c3a8d3347a21cda8d049",
+ "결과 지문": "74da5a617acc92997253a4b3b77e899f8775eb74500917aaa032ddebbc341024",
+ "장부 지문(판단 앞)": {
+  "overlay-live/state.json": "87818b8d01aa58349d959decf45b95e82eb1500d7d54f3136066450bff0cb259",
+  "overlay-live/paper-orders.json": "01b42708a6100f85624805a9f8ccc0b73758344156f64b2f207eb675b472e232"
+ },
+ "곁": {
+  "rows_digest": "f5f7cc06bd7d11ad53e984a2891098fb5dc9d48fae65867aa62a784640a3f375"
+ },
+ "주문 결과": {
+  "rebalance": false,
+  "stale": false
+ },
+ "장부 지문(판단 뒤)": {
+  "overlay-live/state.json": "9c07dd9634bcf5a37a68556f44ff097c29684e1e9b95b8894f3eec4b931b4a31",
+  "overlay-live/paper-orders.json": "01b42708a6100f85624805a9f8ccc0b73758344156f64b2f207eb675b472e232"
+ },
+ "오늘 장부 주문": {
+  "overlay-live/paper-orders.json": [
+   {
+    "key": "20261207151252:yield:122630",
+    "at": "2026-12-07 15:12",
+    "code": "122630",
+    "side": "sell",
+    "qty": 190,
+    "filled": 190,
+    "status": "접수 · 체결 확인 190/190주",
+    "order_no": "0000034750",
+    "why": "바탕 봇에 자리 내줌",
+    "price": 56145.0
+   }
+  ]
+ },
+ "덧붙인 시각(한국)": "2026-12-07 15:13:32"
+}
