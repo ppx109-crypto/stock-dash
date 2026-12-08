@@ -389,8 +389,13 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-03",
+  "fetched": "2026-12-08",
   "disclosures": [
+    {
+      "title": "[발행조건확정]증권신고서(채무증권)",
+      "date": "20261208",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000359"
+    },
     {
       "title": "[발행조건확정]증권신고서(채무증권)",
       "date": "20261203",

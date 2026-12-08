@@ -389,8 +389,13 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-08",
   "disclosures": [
+    {
+      "title": "정정신고서제출요구( 2026.11.27. 제출 증권신고서(합병) )",
+      "date": "20261208",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208100007"
+    },
     {
       "title": "주식등의대량보유상황보고서(일반)",
       "date": "20261202",
@@ -445,11 +450,6 @@
       "title": "기타경영사항(자율공시)              (HLB 간암 1차 치료제(리보세라닙,캄렐리주맙 병용요법) FDA에 재승인 서류 제출)",
       "date": "20261012",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261012900006"
-    },
-    {
-      "title": "전환사채(해외전환사채포함)발행후만기전사채취득              ",
-      "date": "20260908",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260908900429"
     }
   ]
 }
