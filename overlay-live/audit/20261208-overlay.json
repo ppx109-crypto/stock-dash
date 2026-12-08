@@ -1,0 +1,83 @@
+{
+ "날": "20261208",
+ "봇": "overlay",
+ "기록 시각(한국)": "2026-12-08 15:14:54",
+ "작업 번호": "47996082685",
+ "작업 시도": "1",
+ "부른 까닭": "workflow_dispatch",
+ "작업 코드 커밋": "3b07ff86fe4d77153652b67ec669b3bd03ca3c57",
+ "판단 때 저장소 HEAD": "3b07ff86fe4d77153652b67ec669b3bd03ca3c57",
+ "코드": {
+  "overlay_live.py": "2d8fca8cac9fb47b98f24a791adc58fc7ec6b4c8"
+ },
+ "입력": {
+  "st": {
+   "held": {},
+   "B": 267239.8449999988,
+   "applied": "상승",
+   "rebalanced_month": "202612",
+   "last_day": "20261207",
+   "signal_day": "20261203",
+   "nav_day": "20261208",
+   "nav": 50971369.0,
+   "month_start_nav": 51591110.0
+  },
+  "day": "20261208",
+  "prev_day": "20261207",
+  "stale": false,
+  "state": "상승",
+  "nav": 50971369.0,
+  "rows_len": 5960,
+  "rows_last": [
+   [
+    "20261203",
+    86900.0
+   ],
+   [
+    "20261204",
+    82330.0
+   ],
+   [
+    "20261207",
+    81760.0
+   ]
+  ]
+ },
+ "결과": {
+  "rebalance": false
+ },
+ "입력 지문": "2290aaf9f9af2321ce0eedd634d79bbfcd56784a83a2e3ca07fa3fb375195c7f",
+ "결과 지문": "74da5a617acc92997253a4b3b77e899f8775eb74500917aaa032ddebbc341024",
+ "장부 지문(판단 앞)": {
+  "overlay-live/state.json": "99c6b0da333aec4e1585a4bee24f2b5722061ea8f2aaa6f78809b90424d0783f",
+  "overlay-live/paper-orders.json": "812d5528a08a0a0300a450619b0b44ed0310147afe65ed226c2ef611e4859bd3"
+ },
+ "곁": {
+  "rows_digest": "dca8411d6ce51adcb0a023c0c5b8c6fc7e0def2f3c4d07893ab5e20caea77f54"
+ },
+ "주문 결과": {
+  "rebalance": false,
+  "stale": false
+ },
+ "장부 지문(판단 뒤)": {
+  "overlay-live/state.json": "13e5594b6c80c5abbf6e2593ab8a1dcd215a04d22c8c012855df9c5e62656e59",
+  "overlay-live/paper-orders.json": "812d5528a08a0a0300a450619b0b44ed0310147afe65ed226c2ef611e4859bd3"
+ },
+ "오늘 장부 주문": {
+  "overlay-live/paper-orders.json": [
+   {
+    "key": "20261208151346:yield:122630",
+    "at": "2026-12-08 15:13",
+    "code": "122630",
+    "side": "sell",
+    "qty": 172,
+    "filled": 172,
+    "status": "접수 · 체결 확인 172/172주",
+    "order_no": "0000035288",
+    "why": "바탕 봇에 자리 내줌",
+    "price": 57745.0
+   }
+  ]
+ },
+ "덧붙인 시각(한국)": "2026-12-08 15:14:54"
+}
