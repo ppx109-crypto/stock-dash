@@ -38,7 +38,7 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-11-30",
+  "fetched": "2026-12-10",
   "disclosures": [
     {
       "title": "[기재정정]분기보고서 (2026.09)",
@@ -179,16 +179,6 @@
       "title": "주식등의대량보유상황보고서(일반)",
       "date": "20260923",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260923000540"
-    },
-    {
-      "title": "기업설명회(IR)개최(안내공시)              ",
-      "date": "20260910",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260910800458"
-    },
-    {
-      "title": "기타경영사항(자율공시)              ",
-      "date": "20260909",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260909800135"
     }
   ]
 }
