@@ -1,0 +1,70 @@
+{
+ "날": "20261211",
+ "봇": "overlay",
+ "기록 시각(한국)": "2026-12-11 15:13:18",
+ "작업 번호": "48722381660",
+ "작업 시도": "1",
+ "부른 까닭": "workflow_dispatch",
+ "작업 코드 커밋": "de02a354c41e3d6ae3c31a928420e6113d952e8e",
+ "판단 때 저장소 HEAD": "f06b2576c6598c5a870983ec24142f2ed07b1cd9",
+ "코드": {
+  "overlay_live.py": "2d8fca8cac9fb47b98f24a791adc58fc7ec6b4c8"
+ },
+ "입력": {
+  "st": {
+   "held": {},
+   "B": 267239.8449999988,
+   "applied": "상승",
+   "rebalanced_month": "202612",
+   "last_day": "20261210",
+   "signal_day": "20261203",
+   "nav_day": "20261211",
+   "nav": 51260897.0,
+   "month_start_nav": 51591110.0
+  },
+  "day": "20261211",
+  "prev_day": "20261210",
+  "stale": false,
+  "state": "상승",
+  "nav": 51260897.0,
+  "rows_len": 5963,
+  "rows_last": [
+   [
+    "20261208",
+    83250.0
+   ],
+   [
+    "20261209",
+    82025.0
+   ],
+   [
+    "20261210",
+    83695.0
+   ]
+  ]
+ },
+ "결과": {
+  "rebalance": false
+ },
+ "입력 지문": "c2aa8e8a549bf3a57355740a653ca15f22edbe5d41f6db8030edf59a9888df03",
+ "결과 지문": "74da5a617acc92997253a4b3b77e899f8775eb74500917aaa032ddebbc341024",
+ "장부 지문(판단 앞)": {
+  "overlay-live/state.json": "17cdf0fa0be5ca58c92752f0a79fd1650c631bdbdfabfc7366fc4487b1c7d14a",
+  "overlay-live/paper-orders.json": "812d5528a08a0a0300a450619b0b44ed0310147afe65ed226c2ef611e4859bd3"
+ },
+ "곁": {
+  "rows_digest": "8031844dbf18ff571ec0ddd241b685fa4f2ac23b2f9df437f0566257bd3f969a"
+ },
+ "주문 결과": {
+  "rebalance": false,
+  "stale": false
+ },
+ "장부 지문(판단 뒤)": {
+  "overlay-live/state.json": "d09328314bd781e3ffa549c3df03278b130b409c4a2f5e86d4c46987458d431e",
+  "overlay-live/paper-orders.json": "812d5528a08a0a0300a450619b0b44ed0310147afe65ed226c2ef611e4859bd3"
+ },
+ "오늘 장부 주문": {
+  "overlay-live/paper-orders.json": []
+ },
+ "덧붙인 시각(한국)": "2026-12-11 15:13:18"
+}
