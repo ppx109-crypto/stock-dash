@@ -389,8 +389,13 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-11",
   "disclosures": [
+    {
+      "title": "주식등의대량보유상황보고서(약식)",
+      "date": "20261210",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000571"
+    },
     {
       "title": "증권발행실적보고서",
       "date": "20261209",
@@ -455,11 +460,6 @@
       "title": "기타경영사항(종속회사의주요경영사항)              ",
       "date": "20260918",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260918800497"
-    },
-    {
-      "title": "단일판매ㆍ공급계약체결              ",
-      "date": "20260910",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260910800311"
     }
   ]
 }
