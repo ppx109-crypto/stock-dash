@@ -389,8 +389,13 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-11",
+  "fetched": "2026-12-15",
   "disclosures": [
+    {
+      "title": "주주명부폐쇄기간또는기준일설정              ",
+      "date": "20261214",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214801027"
+    },
     {
       "title": "주식등의대량보유상황보고서(약식)",
       "date": "20261210",

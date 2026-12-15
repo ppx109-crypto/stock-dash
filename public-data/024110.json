@@ -38,7 +38,7 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-15",
   "disclosures": [
     {
       "title": "풍문또는보도에대한해명(미확정)              ",
@@ -89,11 +89,6 @@
       "title": "[기재정정]주요사항보고서(상각형조건부자본증권발행결정)",
       "date": "20260921",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260921000105"
-    },
-    {
-      "title": "기업설명회(IR)개최(안내공시)              ",
-      "date": "20260914",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260914800081"
     }
   ]
 }

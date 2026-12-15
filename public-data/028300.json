@@ -389,8 +389,13 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-08",
+  "fetched": "2026-12-15",
   "disclosures": [
+    {
+      "title": "주주명부폐쇄기간또는기준일설정              ",
+      "date": "20261215",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900903"
+    },
     {
       "title": "정정신고서제출요구( 2026.11.27. 제출 증권신고서(합병) )",
       "date": "20261208",
