@@ -389,8 +389,18 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-16",
   "disclosures": [
+    {
+      "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+      "date": "20261215",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801234"
+    },
+    {
+      "title": "주주명부폐쇄기간또는기준일설정              ",
+      "date": "20261215",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801156"
+    },
     {
       "title": "특수관계인으로부터기타유가증권매수",
       "date": "20261211",
@@ -530,16 +540,6 @@
       "title": "기업설명회(IR)개최(안내공시)              ",
       "date": "20261022",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261022800377"
-    },
-    {
-      "title": "특수관계인으로부터기타유가증권매수",
-      "date": "20261016",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261016000490"
-    },
-    {
-      "title": "영업(잠정)실적(공정공시)              ",
-      "date": "20261001",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261001800412"
     }
   ]
 }
