@@ -38,8 +38,18 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-17",
   "disclosures": [
+    {
+      "title": "기타경영사항(자율공시)              ",
+      "date": "20261217",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800472"
+    },
+    {
+      "title": "특수관계인과의내부거래",
+      "date": "20261217",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000385"
+    },
     {
       "title": "주주명부폐쇄기간또는기준일설정              ",
       "date": "20261215",
@@ -179,11 +189,6 @@
       "title": "타법인주식및출자증권취득결정              ",
       "date": "20260930",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260930801006"
-    },
-    {
-      "title": "주식등의대량보유상황보고서(일반)",
-      "date": "20260923",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260923000540"
     }
   ]
 }

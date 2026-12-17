@@ -321,8 +321,13 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-17",
   "disclosures": [
+    {
+      "title": "약관에의한금융거래시계열금융회사의거래상대방의공시",
+      "date": "20261217",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000129"
+    },
     {
       "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
       "date": "20261216",
