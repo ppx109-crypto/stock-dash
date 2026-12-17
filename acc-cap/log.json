@@ -560,5 +560,20 @@
   "held_share_close": 0.0637,
   "trim_f_close": 0.0,
   "trim_f_gap": 0.0
+ },
+ {
+  "date": "20261217",
+  "at": "2026-12-17 15:20",
+  "E": 0.211,
+  "sigma": 0.051711,
+  "why": "20261118 ~ 20261216 · 든 종목 3",
+  "held_share": 0.2053,
+  "trim_f": 0.0,
+  "trimmed_share": 0.0,
+  "orders": [],
+  "close_check": "확인",
+  "held_share_close": 0.2055,
+  "trim_f_close": 0.0,
+  "trim_f_gap": 0.0
  }
 ]
