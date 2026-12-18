@@ -117,8 +117,23 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-18",
   "disclosures": [
+    {
+      "title": "최대주주등소유주식변동신고서              ",
+      "date": "20261218",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800891"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "date": "20261218",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000411"
+    },
+    {
+      "title": "주식등의대량보유상황보고서(일반)",
+      "date": "20261218",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000366"
+    },
     {
       "title": "[기재정정]임원ㆍ주요주주특정증권등거래계획보고서",
       "date": "20261217",
@@ -213,16 +228,6 @@
       "title": "특수관계인에대한출자",
       "date": "20260929",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260929000574"
-    },
-    {
-      "title": "최대주주등소유주식변동신고서              ",
-      "date": "20260918",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260918800594"
-    },
-    {
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20260918",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260918000364"
     }
   ]
 }

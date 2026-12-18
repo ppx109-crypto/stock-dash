@@ -117,8 +117,13 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-18",
   "disclosures": [
+    {
+      "title": "특수관계인에대한주식의처분",
+      "date": "20261218",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000376"
+    },
     {
       "title": "주주명부폐쇄기간또는기준일설정              ",
       "date": "20261216",
@@ -263,11 +268,6 @@
       "title": "[기재정정]주식소각결정              ",
       "date": "20261127",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800597"
-    },
-    {
-      "title": "자기주식취득결과보고서",
-      "date": "20261127",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001321"
     }
   ]
 }
