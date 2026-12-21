@@ -38,8 +38,18 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-21",
   "disclosures": [
+    {
+      "title": "특수관계인과의수익증권거래",
+      "date": "20261221",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000019"
+    },
+    {
+      "title": "특수관계인과의보험거래",
+      "date": "20261221",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000017"
+    },
     {
       "title": "주주명부폐쇄기간또는기준일설정              ",
       "date": "20261216",
@@ -149,21 +159,6 @@
       "title": "풍문또는보도에대한해명(미확정)              ",
       "date": "20261002",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261002800172"
-    },
-    {
-      "title": "특수관계인과의보험거래",
-      "date": "20260921",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260921000365"
-    },
-    {
-      "title": "특수관계인에대한출자",
-      "date": "20260921",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260921000359"
-    },
-    {
-      "title": "특수관계인과의수익증권거래",
-      "date": "20260921",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260921000351"
     }
   ]
 }
