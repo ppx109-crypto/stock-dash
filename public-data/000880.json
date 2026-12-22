@@ -321,8 +321,48 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-22",
   "disclosures": [
+    {
+      "title": "주요사항보고서(자기주식처분결정)",
+      "date": "20261222",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000432"
+    },
+    {
+      "title": "특수관계인과의내부거래",
+      "date": "20261222",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000325"
+    },
+    {
+      "title": "특수관계인과의내부거래",
+      "date": "20261222",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000323"
+    },
+    {
+      "title": "특수관계인과의내부거래",
+      "date": "20261222",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000320"
+    },
+    {
+      "title": "특수관계인과의내부거래",
+      "date": "20261222",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000315"
+    },
+    {
+      "title": "특수관계인과의내부거래",
+      "date": "20261222",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000314"
+    },
+    {
+      "title": "특수관계인과의내부거래",
+      "date": "20261222",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000312"
+    },
+    {
+      "title": "특수관계인에대한담보제공",
+      "date": "20261222",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000310"
+    },
     {
       "title": "약관에의한금융거래시계열금융회사의거래상대방의공시",
       "date": "20261217",
@@ -422,11 +462,6 @@
       "title": "임원ㆍ주요주주특정증권등소유상황보고서",
       "date": "20260930",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260930000591"
-    },
-    {
-      "title": "[기재정정]약관에의한금융거래시계열금융회사의거래상대방의공시",
-      "date": "20260922",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260922000166"
     }
   ]
 }
