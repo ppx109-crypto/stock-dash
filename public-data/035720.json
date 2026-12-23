@@ -117,8 +117,13 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-18",
+  "fetched": "2026-12-23",
   "disclosures": [
+    {
+      "title": "회사분할결정(종속회사의주요경영사항)              ",
+      "date": "20261223",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800117"
+    },
     {
       "title": "특수관계인에대한주식의처분",
       "date": "20261218",
@@ -263,11 +268,6 @@
       "title": "주요사항보고서(자기주식처분결정)",
       "date": "20261130",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001358"
-    },
-    {
-      "title": "[기재정정]주식소각결정              ",
-      "date": "20261127",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800597"
     }
   ]
 }
