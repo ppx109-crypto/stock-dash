@@ -389,8 +389,13 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-18",
+  "fetched": "2026-12-24",
   "disclosures": [
+    {
+      "title": "최대주주등소유주식변동신고서              ",
+      "date": "20261224",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800616"
+    },
     {
       "title": "최대주주등소유주식변동신고서              ",
       "date": "20261211",

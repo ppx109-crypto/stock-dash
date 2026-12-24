@@ -38,8 +38,13 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-24",
   "disclosures": [
+    {
+      "title": "기업설명회(IR)개최(안내공시)              ",
+      "date": "20261224",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800215"
+    },
     {
       "title": "신탁계약해지결과보고서",
       "date": "20261216",
@@ -184,11 +189,6 @@
       "title": "연결재무제표기준영업(잠정)실적(공정공시)(자회사의 주요경영사항)              ",
       "date": "20261029",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029800350"
-    },
-    {
-      "title": "연결재무제표기준영업(잠정)실적(공정공시)(자회사의 주요경영사항)              ",
-      "date": "20261029",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029800346"
     }
   ]
 }

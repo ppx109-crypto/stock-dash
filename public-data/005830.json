@@ -38,8 +38,18 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-22",
+  "fetched": "2026-12-24",
   "disclosures": [
+    {
+      "title": "특수관계인과의예ㆍ적금거래",
+      "date": "20261224",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000419"
+    },
+    {
+      "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "date": "20261224",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000408"
+    },
     {
       "title": "기타경영사항(자율공시)              ",
       "date": "20261222",
