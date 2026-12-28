@@ -38,8 +38,13 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-24",
+  "fetched": "2026-12-28",
   "disclosures": [
+    {
+      "title": "일괄신고서",
+      "date": "20261228",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000423"
+    },
     {
       "title": "기업설명회(IR)개최(안내공시)              ",
       "date": "20261224",
@@ -184,11 +189,6 @@
       "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
       "date": "20261029",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029800387"
-    },
-    {
-      "title": "연결재무제표기준영업(잠정)실적(공정공시)(자회사의 주요경영사항)              ",
-      "date": "20261029",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029800350"
     }
   ]
 }
