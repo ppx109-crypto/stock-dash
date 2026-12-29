@@ -389,8 +389,13 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-24",
+  "fetched": "2026-12-29",
   "disclosures": [
+    {
+      "title": "주식등의대량보유상황보고서(일반)",
+      "date": "20261229",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000673"
+    },
     {
       "title": "최대주주등소유주식변동신고서              ",
       "date": "20261224",
