@@ -38,8 +38,13 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-29",
+  "fetched": "2026-12-30",
   "disclosures": [
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "date": "20261230",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000413"
+    },
     {
       "title": "최대주주등소유주식변동신고서              ",
       "date": "20261229",
@@ -184,11 +189,6 @@
       "title": "계열금융회사의약관에의한금융거래-[유가증권-수익증권]",
       "date": "20261015",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261015000068"
-    },
-    {
-      "title": "주식등의대량보유상황보고서(약식)",
-      "date": "20261002",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261002000451"
     }
   ]
 }

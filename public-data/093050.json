@@ -389,7 +389,7 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-29",
+  "fetched": "2026-12-30",
   "disclosures": [
     {
       "title": "주식등의대량보유상황보고서(일반)",
@@ -475,11 +475,6 @@
       "title": "주식등의대량보유상황보고서(일반)",
       "date": "20261020",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261020000352"
-    },
-    {
-      "title": "주요사항보고서(자기주식취득결정)",
-      "date": "20260930",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260930000515"
     }
   ]
 }

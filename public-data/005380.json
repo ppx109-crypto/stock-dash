@@ -389,8 +389,13 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-24",
+  "fetched": "2026-12-30",
   "disclosures": [
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "date": "20261230",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001029"
+    },
     {
       "title": "특수관계인으로부터기타유가증권매수",
       "date": "20261224",
@@ -535,11 +540,6 @@
       "title": "연결재무제표기준영업(잠정)실적(공정공시)              ",
       "date": "20261029",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029800228"
-    },
-    {
-      "title": "특수관계인으로부터기타유가증권매수",
-      "date": "20261023",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261023000336"
     }
   ]
 }
