@@ -38,8 +38,13 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-30",
+  "fetched": "2026-12-31",
   "disclosures": [
+    {
+      "title": "풍문또는보도에대한해명(미확정)              ",
+      "date": "20261231",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800068"
+    },
     {
       "title": "동일인등출자계열회사와의상품ㆍ용역거래",
       "date": "20261230",
