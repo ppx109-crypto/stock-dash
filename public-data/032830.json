@@ -38,7 +38,7 @@
   ],
   "basis": "CFS",
   "business_excerpt": "",
-  "fetched": "2026-12-31",
+  "fetched": "2027-01-01",
   "disclosures": [
     {
       "title": "풍문또는보도에대한해명(미확정)              ",
@@ -184,11 +184,6 @@
       "title": "주요사항보고서(자본으로인정되는채무증권발행결정)",
       "date": "20261008",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261008000655"
-    },
-    {
-      "title": "풍문또는보도에대한해명(미확정)              ",
-      "date": "20261002",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261002800172"
     }
   ]
 }
